@@ -8,7 +8,7 @@ cardVersion: 3.0.0
 tags: [energy, water, industry]
 patterns: [converge-on-proven, aggregate-demand, stabilize-across-systems]
 evidence: test-specified
-draft: true
+draft: false
 ---
 
 Most things get cheaper the second time you build them. The plans are finished, the crew knows the order of work, and the mistakes have been made once.
