@@ -8,7 +8,7 @@ cardVersion: "2.1.3"
 tags: [transport, energy]
 patterns: [fund-the-high-value-increment, converge-on-proven, growth-with-less-harm]
 evidence: test-specified
-draft: true
+draft: false
 ---
 
 If you've stood on a platform as a diesel train pulls out, you know the moment. The engine roars, you smell the exhaust, and the train takes its time getting up to speed.
