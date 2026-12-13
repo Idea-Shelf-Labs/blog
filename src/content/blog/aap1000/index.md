@@ -4,7 +4,7 @@ description: "The US built its AP1000s as one-offs. Freeze a construction-inform
 pubDate: 2026-11-29
 heroImage: ./images/repeat-pays.png
 ideaId: aap1000
-cardVersion: 3.0.0
+cardVersion: 3.0.1
 tags: [energy, water, industry]
 patterns: [converge-on-proven, aggregate-demand, stabilize-across-systems]
 evidence: test-specified
@@ -89,9 +89,9 @@ The frozen part is the heart of the plant: the reactor vessel, two steam generat
 
 That reactor system makes 3,415 MWt of heat. The turbine turns it into 1,200 MWe gross. Published figures for what one unit sends to the grid, with wet cooling, range from 1,102 to 1,117 MWe.
 
-On October 14, 2026, the NRC published a direct final rule renewing the certification with Revision 20 of the design control document. Revision 20 includes construction and operating experience from Vogtle 3 and 4. The comment period closed November 13, 2026. The rule is scheduled to take effect on December 28, 2026, unless it's withdrawn after significant adverse comments. Until then, Revision 19 is the only certified revision.
+On October 14, 2026, the NRC published a direct final rule to renew the certification and add Revision 20 of the design control document, which includes construction and operating experience from Vogtle 3 and 4. On December 4, 2026, the NRC withdrew that rule after at least one significant adverse comment. It says it will answer the comments in a later final rule, with no new date. Until then, Revision 19 is the only certified revision, and it stays valid through February 27, 2046.
 
-Revision 20 is the best available reference for a repeat. The proposal is to freeze that reference, not to keep redesigning it for each buyer. Revision 20 doesn't make Vogtle's construction drawings or work packages part of the certificate, though. The line's owner needs and controls that full set itself.
+Revision 20 is still the closest thing to an as-built reference for a repeat, but it isn't certified yet. The proposal is to freeze that reference, not to keep redesigning it for each buyer. If it never is, a first unit would have to carry Vogtle's changes as site departures, which is the one-off pattern this idea is trying to end. Revision 20 doesn't make Vogtle's construction drawings or work packages part of the certificate, though. The line's owner needs and controls that full set itself.
 
 The fuel stays the certified assembly, inside its certified limits, and the reactor runs inside the operating bands its safety analysis assumed. The turbine side counts as standard only within stated limits on backpressure, steam drawn off and condensate temperature. A kit that pushes the turbine past them is a new standard plant, not a kit.
 
@@ -207,6 +207,7 @@ Read the full lab card: [AAP1000 serial reactor line](https://github.com/Idea-Sh
 - [S15] World Nuclear Association, "Vogtle 3 (World Nuclear Association reactor database; operating details from IAEA PRIS)" (2026). https://world-nuclear.org/nuclear-reactor-database/details/Vogtle-3
 - [S16] World Nuclear Association, "Vogtle 4 (World Nuclear Association reactor database)" (2026). https://world-nuclear.org/nuclear-reactor-database/details/Vogtle-4
 - [S17] US Nuclear Regulatory Commission (Federal Register), "AP1000 Design Certification Renewal, direct final rule (Federal Register document 2026-21030, 91 FR 65091-65100)" (2026). https://www.govinfo.gov/content/pkg/FR-2026-10-14/html/2026-21030.htm
+- [S18] US Nuclear Regulatory Commission (Federal Register), "AP1000 Design Certification Renewal; Withdrawal" (doc 2026-24698, 91 FR 79471), 2026-12-04. https://www.federalregister.gov/documents/2026/12/04/2026-24698/ap1000-design-certification-renewal-withdrawal
 - [S26] US Department of Energy, "Pathways to Commercial Liftoff: Advanced Nuclear (September 2024 update)" (2024). https://gain.inl.gov/content/uploads/4/2024/11/DOE-Advanced-Nuclear-Liftoff-Report.pdf
 - [S27] US Energy Information Administration, "Monthly Energy Review, November 2026 (full report; Section 8 Nuclear Energy, Table 8.1 Nuclear Energy Overview)" (2026). https://www.eia.gov/totalenergy/data/monthly/pdf/mer.pdf
 - [S28] Georgia Power, "Georgia marks 50 years of clean, reliable nuclear energy (press release)" (2025). https://www.georgiapower.com/news-hub/press-releases/50-years-clean-reliable-nuclear-energy.html
