@@ -15,7 +15,7 @@ draft: false
 
 On the coldest morning of the year, every house on the street turns up the heat in the same hour. That's a hard moment for a heat pump bolted to the side of a house. It has to pull warmth out of freezing air, and it works hardest for the least return.
 
-A large British field trial put numbers on it. The typical air-source heat pump delivered 2.80 units of heat for each unit of electricity over a season. On the coldest day, the typical unit managed 2.44. So demand peaks at the same time the heat pumps lose efficiency.
+A large British field trial put numbers on it. The median air-source heat pump delivered 2.80 units of heat for each unit of electricity over a season. On the coldest day, the median unit managed 2.44. So demand peaks at the same time the heat pumps lose efficiency.
 
 Heating and cooling already make up about half of an American home's energy use. There's another way to feed those heat pumps, and it starts with neighbors sharing heat under the street.
 
@@ -100,7 +100,7 @@ It's a fair worry. Legionella bacteria grow in water between about 20 and 45 °C
 
 But people catch Legionnaires' disease by breathing in contaminated droplets. A sealed pipe under the street makes no droplets. So the plan goes after the conditions the bacteria need: no spray, no stagnant branches, and a locked upper limit on the warm return.
 
-By default, your tap water never touches the loop. Hot water for showers stays separate, stored at 60 °C or more. Each building gets a heat exchanger by default. Where the loop could freeze, it carries propylene glycol, never toxic ethylene glycol. Framingham, Massachusetts, runs 20 to 25%.
+By default, your tap water never touches the loop. Hot water for showers stays separate, stored at 60 °C or more. Each building gets a heat exchanger by default. Where the loop could freeze, it carries propylene glycol, never toxic ethylene glycol. Framingham, Massachusetts, is reported at 20 to 25% propylene glycol.
 
 ## Rivals, and how this fails
 
@@ -142,7 +142,7 @@ Read the full lab card: [5th-gen district heating and cooling](https://github.co
 - S5. Electrification of Heat: Interim Insights from Heat Pump Performance Data. Energy Systems Catapult, 2023-03. https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Insights-from-Heat-Pump-Performance-Data-1.pdf
 - S6. Cost and Performance Analysis for Five Existing Geothermal Heat Pump-Based District Energy Systems in the United States (NREL/TP-5700-86678). National Renewable Energy Laboratory, 2023-07. https://docs.nlr.gov/docs/fy23osti/86678.pdf
 - S11. Case Study: Framingham, Massachusetts. Building Decarbonization Coalition, 2025. https://buildingdecarb.org/resource/case-study-framingham-massachusetts
-- S12. Framingham networked-geothermal case profile (secondary; cites Eversource December 2025 webinar). Project teaching profile, 2026-03. https://www.juniperkatz.com/teaching/networked-geothermal-in-massachusetts/framingham/
+- S12. Framingham networked-geothermal case profile (secondary; cites Eversource December 2025 webinar). Juniper Katz, Ph.D. (teaching site), 2026-03. https://www.juniperkatz.com/teaching/networked-geothermal-in-massachusetts/framingham/
 - S14. Central Energy Facility (Stanford Energy System Innovations). Stanford University, 2026. https://sesi.stanford.edu/energy-systems/central-energy-facility
 - S16. Energy Server with integrated Heat Capture datasheet. Bloom Energy, 2025. https://www.bloomenergy.com/wp-content/uploads/bloom-integrated-heat-capture-system-data-sheet.pdf
 - S27. The February 2021 Cold Weather Outages in Texas and the South Central United States. FERC and NERC, 2021-11. https://www.ferc.gov/sites/default/files/2021-12/Cold%20Weather%20Report_%202021_120821.pdf
