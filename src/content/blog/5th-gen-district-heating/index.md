@@ -100,7 +100,7 @@ It's a fair worry. Legionella bacteria grow in water between about 20 and 45 °C
 
 But people catch Legionnaires' disease by breathing in contaminated droplets. A sealed pipe under the street makes no droplets. So the plan goes after the conditions the bacteria need: no spray, no stagnant branches, and a locked upper limit on the warm return.
 
-By default, your tap water never touches the loop. Hot water for showers stays separate, stored at 60 °C or more. Each building gets a heat exchanger by default. Where the loop could freeze, it carries propylene glycol, never toxic ethylene glycol. Framingham, Massachusetts, is reported at 20 to 25% propylene glycol.
+By default, your tap water never touches the loop. Hot water for showers stays separate, stored at 60 °C or more. Each building gets a heat exchanger by default. Where the loop could freeze, it carries propylene glycol, never toxic ethylene glycol. Framingham, Massachusetts, is reported at 20 to 25%.
 
 ## Rivals, and how this fails
 
