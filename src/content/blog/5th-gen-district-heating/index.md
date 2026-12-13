@@ -8,7 +8,7 @@ cardVersion: "2.0.11"
 tags: [energy, buildings, resilience]
 patterns: [converge-on-proven, stabilize-across-systems, remove-single-points-of-failure]
 evidence: test-specified
-draft: true
+draft: false
 ---
 
 *Every home keeps its own heat pump. Neighbors share the heat through one loop, and a small fuel-cell plant can add backup power and heat, plus summer cooling.*
@@ -134,7 +134,7 @@ Estimated from data: about 161 kilowatts of heat, a computed estimate from the d
 
 Assumptions: the 40% electricity saving compares numbers from different countries, so it's illustrative. The $1.70 to $3.00 idling loss uses an idle level borrowed from another fuel-cell model's figures and an example 4-cent grid price; neither is a figure for this model. The 2.5 to 20 hour cold starts were reported for small units. The three-stage heat path and the case against chilling the loop are engineering reasoning, not a tested design. The no-hub comparison is modeled. The compressed-gas ride-through is a catalog estimate that Bloom hasn't confirmed.
 
-Read the full lab card: [CARD URL PENDING]
+Read the full lab card: [5th-gen district heating and cooling](https://github.com/Idea-Shelf-Labs/idea-shelf/blob/main/cards/5th-gen-district-hc.md) on GitHub, with every figure, source and failure mode.
 
 ## Sources
 
