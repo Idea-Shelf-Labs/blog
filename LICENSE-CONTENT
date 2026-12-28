@@ -55,6 +55,36 @@ Satellite imagery (qattara hero map and src/assets/og-default.png only):
   the Sentinel-2 derived inset, keep the Sentinel notice above (Legal notice on the use of
   Copernicus Sentinel Data and Service Information).
 
+src/content/blog/plug-in-hybrid-trains/
+
+The acceleration rates in station-cycle.png and acceleration-bands.png come from B. T. Scales,
+Fundamentals of Train Operation (1998), archived by the US DOT National Transportation Library.
+The charts and the station-pocket diagram are Idea Shelf Labs artwork. The rates are facts from
+that source and are not licensed under CC BY 4.0.
+
+The wire cost figures in wire-cost.png come from the Association of American Railroads catenary
+electrification study and from other published US project figures cited in the post. The chart
+is ours; the figures stay with their publishers.
+
+The power-peak ranges in island-power-peaks.png come from a Pfalznetz forecast by German
+Aerospace Center (DLR) researchers, published by Civil-Comp Press (2024). The chart is ours;
+the forecast stays with its authors and publisher.
+
+src/content/blog/phev/
+
+port-cost-ranges.png uses National Renewable Energy Laboratory model inputs. The chart is ours.
+
+electric-share.png uses International Council on Clean Transportation figures. The chart is ours.
+
+src/content/blog/aap1000/
+
+cost-path.png and repeat-pays.png use Idaho National Laboratory and US Department of Energy
+figures. The charts are ours.
+
+frozen-core-kits.png and heat-budget.png use ratings from the Westinghouse / US Nuclear
+Regulatory Commission design control document. They are our diagrams, not reproductions of
+those figures, and the design data stays with its owners.
+
 
 =======================================================================
 
