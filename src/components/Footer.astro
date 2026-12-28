@@ -1,16 +1,30 @@
 ---
 const today = new Date();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 <footer>
-	&copy; {today.getFullYear()} Idea Shelf.
-	</footer>
+	&copy; {today.getFullYear()} Idea Shelf Labs. Posts and images <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (<a href="https://github.com/Idea-Shelf-Labs/blog/blob/main/LICENSE-CONTENT">third-party data notices</a>), code <a href="https://github.com/Idea-Shelf-Labs/blog/blob/main/LICENSE">MIT</a>.
+	<span aria-hidden="true"> · </span>
+	<a href={`${base}/privacy/`}>Privacy</a>
+	<p class="ai-disclosure">Posts and figures are produced with AI tools under human editorial review; Idea Shelf Labs holds editorial responsibility.</p>
+</footer>
 <style>
 	footer {
 		padding: 2em 1em 6em 1em;
 		background: linear-gradient(var(--gray-gradient)) no-repeat;
 		color: rgb(var(--gray));
 		text-align: center;
+	}
+	.ai-disclosure {
+		margin: 0.8em 0 0;
+	}
+	footer a {
+		color: rgb(var(--gray));
+		text-decoration: none;
+	}
+	footer a:hover {
+		color: rgb(var(--gray-dark));
 	}
 	.social-links {
 		display: flex;
