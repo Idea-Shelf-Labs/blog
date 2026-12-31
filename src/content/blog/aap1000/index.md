@@ -19,9 +19,9 @@ Even so, repetition showed through. On the same site, Unit 4 is reported to have
 
 So stop treating each AP1000 as a project and treat it as a product. Take the reference design, with what Vogtle's construction taught folded in, freeze it, and build that same plant again from one module yard. Allow only small, approved changes that make serial production easier. Whatever differs by site, like cooling, desalination or district heat, comes later as a pre-analyzed add-on kit, attached only inside licensed envelopes. Whether the plant and the yard can hold that freeze is what the first repeat unit has to prove; the kits come after.
 
-![Diagram of three boxes in a row. One-off builds: the two Vogtle units cost their owners 31 billion US dollars (2024). Second copy, same site: Unit four was reported 15–20 percent cheaper than Unit three, a contested figure. Serial line: the same frozen plant built again from one module yard, with kits later.](./images/repeat-pays.png)
+![Diagram of three boxes in a row. One-off builds: the two Vogtle units cost their owners 31 billion US dollars (2024). Second copy, same site: Unit four was reported 15–20 percent cheaper than Unit three, a contested figure. Serial line: the same frozen plant built again from one module yard, with kits later. (AI-assisted diagram by Idea Shelf Labs)](./images/repeat-pays.png)
 
-*The two Vogtle units and the reported saving on the second one, which the sources call hard to separate. Source: Idaho National Laboratory, US Department of Energy.*
+*The two Vogtle units and the reported saving on the second one, which the sources call hard to separate. Diagram by Idea Shelf Labs, made with AI tools, from Idaho National Laboratory and US Department of Energy data.*
 
 ## What Vogtle cost, and which part shouldn't recur
 
@@ -59,9 +59,9 @@ Rework is the biggest single piece, and it's the piece a frozen design with comp
 
 None of these savings come free. They depend on the conditions the reports name: ending rework, more productive crews, learning that carries from site to site, a workforce that stays together and suppliers with a steady order book. They also assume complete drawings and work packages before construction starts. A frozen line is a precondition for these projections, not proof that they'll happen.
 
-![Bar chart of overnight capital cost per kilowatt. Vogtle as built: 15,000 2024 $/kWe. Next two-unit plant: 8,300–10,000 2024 $/kWe. Third and fourth plants: 6,200–7,800 2024 $/kWe, the third plant at the top of that range and the fourth at the bottom. Mature line: 4,700 2024 $/kWe.](./images/cost-path.png)
+![Bar chart of overnight capital cost per kilowatt. Vogtle as built: 15,000 2024 $/kWe. Next two-unit plant: 8,300–10,000 2024 $/kWe. Third and fourth plants: 6,200–7,800 2024 $/kWe, the third plant at the top of that range and the fourth at the bottom. Mature line: 4,700 2024 $/kWe. (AI-assisted chart by Idea Shelf Labs)](./images/cost-path.png)
 
-*Vogtle as built, then projections for the plants that follow. The next-plant whisker runs from the Department of Energy's figure to Idaho National Laboratory's; the third-and-fourth whisker runs from the fourth plant to the third, not an uncertainty range. Source: Idaho National Laboratory, US Department of Energy.*
+*Vogtle as built, then projections for the plants that follow. The next-plant whisker runs from the Department of Energy's figure to Idaho National Laboratory's; the third-and-fourth whisker runs from the fourth plant to the third, not an uncertainty range. Chart by Idea Shelf Labs, made with AI tools, from Idaho National Laboratory and US Department of Energy data.*
 
 ## What a line of identical reactors would buy
 
@@ -107,15 +107,15 @@ Each new site reopens what the certification left open. That means how the plant
 
 Kits settle them ahead of time, at four named points. Think of the frozen plant as a chassis with four sockets. A kit may change how much power reaches the grid, and what gets built around the plant. It must not change the reactor's primary system, its passive-safety analysis or the nuclear-island modules.
 
-![Diagram. A frozen core box, the reactor system making 3,415 MWt of heat with passive safety and the nuclear-island modules, feeds a turbine box rated 1,200 MWe gross, inside stated limits. From the turbine, arrows lead to four interface boxes: heat sink, chosen per site; steam draw-off, capped, for heat or desalination; electrical take-off, a non-safety feed for desalination; and heat for desalination, which can be none, steam or condenser heat.](./images/frozen-core-kits.png)
+![Diagram. A frozen core box, the reactor system making 3,415 MWt of heat with passive safety and the nuclear-island modules, feeds a turbine box rated 1,200 MWe gross, inside stated limits. From the turbine, arrows lead to four interface boxes: heat sink, chosen per site; steam draw-off, capped, for heat or desalination; electrical take-off, a non-safety feed for desalination; and heat for desalination, which can be none, steam or condenser heat. (AI-assisted diagram by Idea Shelf Labs)](./images/frozen-core-kits.png)
 
-*The frozen plant and its four kit interfaces. Source: Westinghouse / US Nuclear Regulatory Commission.*
+*The frozen plant and its four kit interfaces. Diagram by Idea Shelf Labs, made with AI tools, from Westinghouse / US Nuclear Regulatory Commission data.*
 
 The heat sink is where the turbine's exhaust steam is condensed and returned. Every unit has the same heat to shed there, up to about 2,215 MWt by our estimate. What changes is where it goes. A river or a wet tower can take it.
 
-![Bar chart in megawatts thermal. The reactor system makes 3,415 MWt of heat. Up to about 2,215 MWt (estimate) goes to the condenser: heat made minus the turbine's 1,200 MWe gross electric output.](./images/heat-budget.png)
+![Bar chart in megawatts thermal. The reactor system makes 3,415 MWt of heat. Up to about 2,215 MWt (estimate) goes to the condenser: heat made minus the turbine's 1,200 MWe gross electric output. (AI-assisted chart by Idea Shelf Labs)](./images/heat-budget.png)
 
-*Heat made comes from the design control document; the condenser figure is our estimate. Source: Westinghouse / US Nuclear Regulatory Commission.*
+*Heat made comes from the design control document; the condenser figure is our estimate. Chart by Idea Shelf Labs, made with AI tools, from Westinghouse / US Nuclear Regulatory Commission data.*
 
 Air cooling is the hard case. On a hot day an air-cooled condenser loses pressure margin and output falls, right when a summer-peaking grid needs it most. A 2007 study for an AP1000 unit at the Vogtle site found one wasn't feasible with the current turbine. Whether that holds at other inland sites is untested, and nobody knows yet how much output a working design would lose. An inland buyer would be buying firm capacity that's openly lower on the hottest days. Until a design fits the turbine, there's no dry-cool kit.
 
