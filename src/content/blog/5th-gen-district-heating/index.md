@@ -31,11 +31,11 @@ These loops already run. Stanford gets 88% of its campus heat from recovered was
 
 Run the rough math. A heat pump working at that campus benchmark of 4.7 would use about 40% less electricity than one working at 2.80. That compares numbers from different countries and climates, so a real street has to show it.
 
-![Diagram of a shared lukewarm loop under a street. Homes heating take heat out, homes and a business cooling put heat in, a borehole field anchors the loop to the ground, a daily buffer tank smooths swings, a dry cooler handles summer extremes, and a fuel-cell hub feeds power and heat.](./images/loop-flow.png)
-*Homes and businesses trade heat through one lukewarm loop. Boreholes anchor it to the ground, and the hub adds power and recovered heat.*
+![Diagram of a shared lukewarm loop under a street. Homes heating take heat out, homes and a business cooling put heat in, a borehole field anchors the loop to the ground, a daily buffer tank smooths swings, a dry cooler handles summer extremes, and a fuel-cell hub feeds power and heat. (AI-assisted diagram by Idea Shelf Labs)](./images/loop-flow.png)
+*Homes and businesses trade heat through one lukewarm loop. Boreholes anchor it to the ground, and the hub adds power and recovered heat. Diagram by Idea Shelf Labs, made with AI tools.*
 
-![Chart of heat-pump efficiency: air-source heat pumps in a UK field trial delivered 2.80 units of heat per unit of electricity over a season and 2.44 on the coldest day; three U.S. university ground-loop systems average 4.7.](./images/efficiency.png)
-*The 4.7 is a campus ground-loop benchmark, not proven performance for a residential network. Different countries and climates, so a real street has to confirm it.*
+![Chart of heat-pump efficiency: air-source heat pumps in a UK field trial delivered 2.80 units of heat per unit of electricity over a season and 2.44 on the coldest day; three U.S. university ground-loop systems average 4.7. (AI-assisted chart by Idea Shelf Labs)](./images/efficiency.png)
+*The 4.7 is a campus ground-loop benchmark, not proven performance for a residential network. Different countries and climates, so a real street has to confirm it. Chart by Idea Shelf Labs, made with AI tools.*
 
 ## The claim, in two parts
 
@@ -70,8 +70,8 @@ Keep the waste heat in proportion. The loop's heat pumps already make heat cheap
 
 Idling costs money too. In one worked example, with grid power at 4 cents, holding one unit at a low idle loses roughly $1.70 to $3.00 an hour in gas.
 
-![Chart of when the hub's fuel beats grid power: below about 5.5 to 6.8 cents per kilowatt-hour of grid power, heat pumps run on the grid and the hub holds at minimum; above it, the hub ramps up. The fully loaded break-even, including the fuel cell's own cost, is unknown.](./images/price-switch.png)
-*On fuel alone, the hub beats grid power above about 5.5 to 6.8 cents per kilowatt-hour. The full break-even is still unknown.*
+![Chart of when the hub's fuel beats grid power: below about 5.5 to 6.8 cents per kilowatt-hour of grid power, heat pumps run on the grid and the hub holds at minimum; above it, the hub ramps up. The fully loaded break-even, including the fuel cell's own cost, is unknown. (AI-assisted chart by Idea Shelf Labs)](./images/price-switch.png)
+*On fuel alone, the hub beats grid power above about 5.5 to 6.8 cents per kilowatt-hour. The full break-even is still unknown. Chart by Idea Shelf Labs, made with AI tools.*
 
 ## Summer: heat becomes cooling
 
@@ -83,8 +83,8 @@ There's a real-world precedent. In 2005, Verizon installed seven 200-kilowatt fu
 
 Absorption cooling has a limit. A single-stage chiller returns about 0.7 to 0.8 units of cooling for each unit of heat, and output may drop when the hot water is 100 °C. It also needs a steady cooling load to be worth running. So the first site needs a business with steady cooling demand.
 
-![Diagram of hub heat flow: the fuel cell's heat capture makes 100 °C hot water, and a first heat exchanger passes it into the hub's sealed circuit. In winter a second heat exchanger passes the heat to the loop side without mixing, and a temperature-control station keeps the loop between 10 and 30 °C. In summer the heat drives an absorption chiller whose 7 °C chilled water runs in a separate commercial circuit to a business. Surplus heat goes to a dry cooler.](./images/hub-heat-flow.png)
-*The hub's water never mixes with the loop's. Summer chilled water runs on its own commercial circuit.*
+![Diagram of hub heat flow: the fuel cell's heat capture makes 100 °C hot water, and a first heat exchanger passes it into the hub's sealed circuit. In winter a second heat exchanger passes the heat to the loop side without mixing, and a temperature-control station keeps the loop between 10 and 30 °C. In summer the heat drives an absorption chiller whose 7 °C chilled water runs in a separate commercial circuit to a business. Surplus heat goes to a dry cooler. (AI-assisted diagram by Idea Shelf Labs)](./images/hub-heat-flow.png)
+*The hub's water never mixes with the loop's. Summer chilled water runs on its own commercial circuit. Diagram by Idea Shelf Labs, made with AI tools.*
 
 ## When the grid drops: backup power and heat
 

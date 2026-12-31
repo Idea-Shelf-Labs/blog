@@ -47,9 +47,9 @@ Take a modest pack aimed at 40 electric miles, the test point in a 35-to-50-mile
 
 A parked car has hours to collect that. At 3.3 kilowatts it takes about four hours. At 1.4 kilowatts, about what an ordinary 120-volt outlet delivers, an eight-hour stay still supplies about 80 to 86 percent of it. A busy shared lot can turn a Level 2 outlet down to that same rate. And a partial refill is fine: when the battery runs low, the engine takes over.
 
-![Flow diagram of our worked example. A daily electric range target in the band 35–50 miles of electric range (estimate), tested at our chosen point, uses 12 kWh (battery output) (estimate) of battery energy, which takes 13–14 kWh at the wall (estimate) from the wall after charging losses. A full refill at a slow outlet takes 9.3–10 hours (estimate), so an eight-hour stay supplies 80–86 percent (estimate) of it, and the engine covers the rest.](./images/workday-refill.png)
+![Flow diagram of our worked example. A daily electric range target in the band 35–50 miles of electric range (estimate), tested at our chosen point, uses 12 kWh (battery output) (estimate) of battery energy, which takes 13–14 kWh at the wall (estimate) from the wall after charging losses. A full refill at a slow outlet takes 9.3–10 hours (estimate), so an eight-hour stay supplies 80–86 percent (estimate) of it, and the engine covers the rest. (AI-assisted diagram by Idea Shelf Labs)](./images/workday-refill.png)
 
-*A worked example, not a measured vehicle; real consumption varies a lot by car. Our estimate; assumptions under How we got these numbers.*
+*A worked example, not a measured vehicle; real consumption varies a lot by car. Our estimate; assumptions under How we got these numbers. Diagram by Idea Shelf Labs, made with AI tools.*
 
 ## Share the power, not the plug
 
@@ -59,9 +59,9 @@ Picture a small workplace lot: ten spaces sharing one 33-kilowatt connection. Wi
 
 Fast charging is the opposite bet: a lot of power at a few posts. A parked car often doesn't need it. A plug-in hybrid that charges only from AC outlets can't use a DC fast port at all, and on AC its own onboard charger sets the pace. And it's expensive. NREL's model inputs put a commercial Level 2 port at $4,400 to $10,600, hardware plus installation, and a 150-kilowatt DC fast port at $112,200 to $196,200, roughly 11 to 45 times as much per port. These are historical model inputs, not current installation quotes, and they leave out utility upgrades, energy bills and repairs. They show why slow charging could win per dollar, not that it does. They're also for commercial Level 2 and DC fast ports, not for an ordinary 120-volt outlet.
 
-![Two cost ranges per port. A commercial Level Two AC port costs 4,400–10,600 USD per port (historical, nominal). A DC fast charging port costs 112,200–196,200 USD per port (historical, nominal). The fast port's range sits far to the right of the slow port's.](./images/port-cost-ranges.png)
+![Two cost ranges per port. A commercial Level Two AC port costs 4,400–10,600 USD per port (historical, nominal). A DC fast charging port costs 112,200–196,200 USD per port (historical, nominal). The fast port's range sits far to the right of the slow port's. (AI-assisted chart by Idea Shelf Labs)](./images/port-cost-ranges.png)
 
-*Installed cost per port, hardware plus installation, from national model inputs. Source: National Renewable Energy Laboratory.*
+*Installed cost per port, hardware plus installation, from national model inputs. Chart by Idea Shelf Labs, made with AI tools, from National Renewable Energy Laboratory data.*
 
 They also price one charger at a time, not a parking lot of managed outlets with its wiring, controller and billing. That all-in cost is what the pilot has to find.
 
@@ -79,9 +79,9 @@ Here's the logic, car for car. Split 60 kWh into four 15 kWh packs and you equip
 
 Here's the fair pushback. In a European study, private plug-in hybrids drove 45 to 49 percent of their distance on electricity. Company cars, where someone else usually pays for fuel, managed 11 to 15 percent.
 
-![Two ranges of electric driving share. European private-car plug-in hybrids drove 45–49 percent of distance on electricity. Company cars, where someone else usually pays for fuel, drove 11–15 percent of distance.](./images/electric-share.png)
+![Two ranges of electric driving share. European private-car plug-in hybrids drove 45–49 percent of distance on electricity. Company cars, where someone else usually pays for fuel, drove 11–15 percent of distance. (AI-assisted chart by Idea Shelf Labs)](./images/electric-share.png)
 
-*Real-world electric driving share from a European study of plug-in hybrids; older, mixed datasets. Source: International Council on Clean Transportation.*
+*Real-world electric driving share from a European study of plug-in hybrids; older, mixed datasets. Chart by Idea Shelf Labs, made with AI tools, from International Council on Clean Transportation data.*
 
 A North American manufacturer sample looks better: RAV4 Prime owners charged on 70 percent of driving days. But charging often isn't the same as driving on electricity. And using up the grid charge isn't the same as driving with the engine off: European fleet data show cars still burning fuel while they do it.
 

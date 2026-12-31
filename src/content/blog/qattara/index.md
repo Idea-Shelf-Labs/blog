@@ -38,9 +38,9 @@ This design changes what fills the basin and how the desalination is powered. Th
 
 ## Following the water
 
-![Satellite map of one illustrative route. Intake and desalination on the coast near El Dabaa; an 85 km pipe climbing to an upper lake on the plateau (site 180 m, full 190 m, 14.3 km², 147 million m³, behind a dam 3.1 km long and about 20 m high); a natural basin to the north-northeast that fills to 155 m without a dam, 43.6 km² and 0.7 billion m³; a 212 m ridge that needs a 22–32 m cut or a booster; the drop down the escarpment to the cliff foot at −71 m; then 150 km of pipe across the depression floor to a C-shaped lake of 490 km² at −97.6 m.](./images/qattara-v4-hero-map.png)
+![Satellite map of one illustrative route. Intake and desalination on the coast near El Dabaa; an 85 km pipe climbing to an upper lake on the plateau (site 180 m, full 190 m, 14.3 km², 147 million m³, behind a dam 3.1 km long and about 20 m high); a natural basin to the north-northeast that fills to 155 m without a dam, 43.6 km² and 0.7 billion m³; a 212 m ridge that needs a 22–32 m cut or a booster; the drop down the escarpment to the cliff foot at −71 m; then 150 km of pipe across the depression floor to a C-shaped lake of 490 km² at −97.6 m. (Satellite imagery from NASA and Copernicus; AI-assisted labels and route overlay by Idea Shelf Labs)](./images/qattara-v4-hero-map.png)
 
-*Source: Idea Shelf Labs route traced on Copernicus elevation data; imagery from NASA Worldview and NASA HLS (contains modified Copernicus Sentinel-2 data). Illustrative, not a survey.*
+*Source: Idea Shelf Labs route traced on Copernicus elevation data; imagery from NASA Worldview and NASA HLS (contains modified Copernicus Sentinel-2 data). Labels and route overlay made by Idea Shelf Labs with AI tools. Illustrative, not a survey.*
 
 The map above follows one route from start to finish. It's one illustrative layout, not a survey or a build plan. The heights come from satellite elevation data that carries a few metres of error, and the site is picked only so the idea can be scored.
 
@@ -52,9 +52,9 @@ Then comes the drop. The water goes over the escarpment to a cliff foot at about
 
 The last stretch is about 150 km of pipe across the depression floor, to a pocket in the southwest. Filled to −97.6 m, it would make a lake of 490 km². That's the same surface area as Lake Tahoe, though far shallower: it would hold about 7.2–7.3 km³.
 
-![Ground profile along the route, with height exaggerated so the shape shows. The pipe climbs over 85 km from sea level to the upper lake at 180–190 m, meets a 212 m ridge that needs a 22–32 m cut or a booster pump losing only 0.01–0.02 kWh/m³, falls 251–261 m to the cliff foot at −71 m, and runs 150 km along the floor to the lake at −97.6 m.](./images/qattara-v5-elevation-profile.png)
+![Ground profile along the route, with height exaggerated so the shape shows. The pipe climbs over 85 km from sea level to the upper lake at 180–190 m, meets a 212 m ridge that needs a 22–32 m cut or a booster pump losing only 0.01–0.02 kWh/m³, falls 251–261 m to the cliff foot at −71 m, and runs 150 km along the floor to the lake at −97.6 m. (AI-assisted chart by Idea Shelf Labs)](./images/qattara-v5-elevation-profile.png)
 
-*Source: Idea Shelf Labs, from Copernicus GLO-30 elevation data along the illustrative route; the pipe line is schematic.*
+*Chart by Idea Shelf Labs, made with AI tools, from Copernicus GLO-30 elevation data along the illustrative route; the pipe line is schematic.*
 
 ## The ridge: dig or pump?
 
@@ -68,9 +68,9 @@ That turns the cut into a cost trade, not a must. On one side is a one-time dig.
 
 ## What the fall gives back
 
-![Bar chart of the net energy from the climb and the drop, per cubic metre of fresh water. With no losses: 0.266 kWh/m³. After pump and turbine losses at an 80–85% round trip: 0.127 to 0.165 kWh/m³. After pipe friction of 0.1–0.4 m per km as well: +0.099 to −0.138 kWh/m³, crossing break-even. A second scale shows reverse osmosis desalination at 3–4.5 kWh/m³, far larger than the best case of 0.099.](./images/qattara-v4-energy-card.png)
+![Bar chart of the net energy from the climb and the drop, per cubic metre of fresh water. With no losses: 0.266 kWh/m³. After pump and turbine losses at an 80–85% round trip: 0.127 to 0.165 kWh/m³. After pipe friction of 0.1–0.4 m per km as well: +0.099 to −0.138 kWh/m³, crossing break-even. A second scale shows reverse osmosis desalination at 3–4.5 kWh/m³, far larger than the best case of 0.099. (AI-assisted chart by Idea Shelf Labs)](./images/qattara-v4-energy-card.png)
 
-*Source: Idea Shelf Labs arithmetic on the route heights; reverse osmosis range from a published review of desalination in the Middle East and North Africa.*
+*Idea Shelf Labs arithmetic on the route heights; reverse osmosis range from a published review of desalination in the Middle East and North Africa. Chart by Idea Shelf Labs, made with AI tools.*
 
 Each metre of head is worth 0.002725 kWh for every cubic metre of water. That's simple physics: the weight of a tonne of water times the height it falls.
 
@@ -110,9 +110,9 @@ This doesn't claim the system breaks even on energy, let alone makes more than i
 
 ## An evening shift, not a giant battery
 
-![Daily timeline: pump water up to the upper lake with midday solar power, release it through turbines in the evening across 251–261 m of drop. At 1–1.5 million m³ a day, about 0.75–1.2 GWh goes in and 0.6–1.0 GWh comes back, an 80–85% round trip. Each million m³ is worth 685–710 MWh before losses. Draining the upper lake's 147 million m³ once would give 90–97 GWh, but at this flow that takes months.](./images/qattara-v5-storage-card.png)
+![Daily timeline: pump water up to the upper lake with midday solar power, release it through turbines in the evening across 251–261 m of drop. At 1–1.5 million m³ a day, about 0.75–1.2 GWh goes in and 0.6–1.0 GWh comes back, an 80–85% round trip. Each million m³ is worth 685–710 MWh before losses. Draining the upper lake's 147 million m³ once would give 90–97 GWh, but at this flow that takes months. (AI-assisted chart by Idea Shelf Labs)](./images/qattara-v5-storage-card.png)
 
-*Source: Idea Shelf Labs, from the route heights on Copernicus GLO-30 elevation data.*
+*Chart by Idea Shelf Labs, made with AI tools, from the route heights on Copernicus GLO-30 elevation data.*
 
 The upper lake can do one more job. Paired with a diked pond at the cliff foot, it could work as a small pumped-storage plant: pump water up at midday when solar power is plentiful, and let it run back through the turbines in the evening. The chart shows the scale. It's a modest evening shift, in line with the 80 % round trip of new pumped-storage plants, not a giant battery. Storage moves energy in time and adds none of its own; the net gain comes only from the drop below sea level.
 
@@ -132,9 +132,9 @@ So, per cubic metre delivered, the lake beats the rival only if a held freshwate
 
 ## Keeping the lake fresh
 
-![Elevation map of the 490 km² lake at −97.6 m, with a salinity target of 1,000 mg/L. The deepest point, −135.8 m, lies in the western pocket, with a flat deep floor below −125 m of about 100 km². A salt cell of 47–54 km² at −99 to −98 m sits at the northeast end behind a bleed gate and a dike about 1 km long and 2 m high. A reserve cell of 19–22 km², floor −109 m behind a ridge about 14 m high, lies to the south.](./images/salt_sink_v4.png)
+![Elevation map of the 490 km² lake at −97.6 m, with a salinity target of 1,000 mg/L. The deepest point, −135.8 m, lies in the western pocket, with a flat deep floor below −125 m of about 100 km². A salt cell of 47–54 km² at −99 to −98 m sits at the northeast end behind a bleed gate and a dike about 1 km long and 2 m high. A reserve cell of 19–22 km², floor −109 m behind a ridge about 14 m high, lies to the south. (AI-assisted map by Idea Shelf Labs)](./images/salt_sink_v4.png)
 
-*Source: Idea Shelf Labs layout on Copernicus GLO-30 elevation data; the 1,000 mg/L target is the USGS upper limit for fresh water.*
+*Idea Shelf Labs layout on Copernicus GLO-30 elevation data; the 1,000 mg/L target is the USGS upper limit for fresh water. Map by Idea Shelf Labs, made with AI tools.*
 
 Evaporation takes the water and leaves the salt. A lake with no outlet gets saltier every year unless you take some water out on purpose.
 
@@ -174,9 +174,9 @@ The third is money. We found no published cost study that transfers to a corrido
 
 ## A later option: the Nile
 
-![Elevation map from the western Nile Delta to the Qattara Depression showing three canal routes and a feeder. Route A runs 397 km from the Nubaria canal at Amreya. Route B runs 507 km from the Delta-head intake near Qanater along the north rim of Wadi El Natrun. Route C, 510 km, drops into the wadi floor at about −21 m and pumps back out. A dashed 160 km gravity feeder links the Delta head to Amreya. All cross the same crest, about 110.5 m, northeast of Moghra.](./images/natrun_vs_moghra_map_v2.png)
+![Elevation map from the western Nile Delta to the Qattara Depression showing three canal routes and a feeder. Route A runs 397 km from the Nubaria canal at Amreya. Route B runs 507 km from the Delta-head intake near Qanater along the north rim of Wadi El Natrun. Route C, 510 km, drops into the wadi floor at about −21 m and pumps back out. A dashed 160 km gravity feeder links the Delta head to Amreya. All cross the same crest, about 110.5 m, northeast of Moghra. (AI-assisted map by Idea Shelf Labs)](./images/natrun_vs_moghra_map_v2.png)
 
-*Source: Idea Shelf Labs route study on Copernicus GLO-30 and GLO-90 elevation data. A later option, outside this design.*
+*Idea Shelf Labs route study on Copernicus GLO-30 and GLO-90 elevation data. A later option, outside this design. Map by Idea Shelf Labs, made with AI tools.*
 
 One more idea sits on the shelf, outside the scored design. In years when Egypt's planners judge some Nile water spare, after existing users, a canal could carry a little of it to the lake. That water needs no desalination, and as the map shows, every route would cross the same low saddle northeast of Moghra, at about 110.5 m. But it brings water-allocation politics, more salt, and the snails that carry schistosomiasis, so it is a separate study, not part of this design. The lab card has the details.
 

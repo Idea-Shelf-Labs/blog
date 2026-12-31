@@ -31,9 +31,9 @@ Then the train sits at the platform and charges from the wire for as long as the
 
 Leaving is the expensive part, in fuel, time and exhaust. The train pulls away under the wire on electric power instead of diesel, through the slow first stretch out of the stop. That's the first thing a pocket aims to save: the diesel a train burns at every stop. At a declared handoff speed the pantograph comes down and the engine takes over. At the next station, the cycle starts again.
 
-![Track diagram of one station pocket, drawn roughly to scale. A short wired arrival side of 0.35 to 0.43 miles plus margin leads to the platform, and a long wired departure side runs 1.7 miles, up to about 2.9 miles, before diesel takes over. About 2.1 to 3.3 miles of wire per track per station (estimate). Below, four steps: brake in, dwell with the diesel off, leave under wire, hand off at the declared speed.](./images/station-cycle.png)
+![Track diagram of one station pocket, drawn roughly to scale. A short wired arrival side of 0.35 to 0.43 miles plus margin leads to the platform, and a long wired departure side runs 1.7 miles, up to about 2.9 miles, before diesel takes over. About 2.1 to 3.3 miles of wire per track per station (estimate). Below, four steps: brake in, dwell with the diesel off, leave under wire, hand off at the declared speed. (AI-assisted diagram by Idea Shelf Labs)](./images/station-cycle.png)
 
-*One station pocket: a short arrival end and a long departure end. Lengths are our arithmetic from published braking and acceleration rates, not a design. Source: B. T. Scales, Fundamentals of Train Operation.*
+*One station pocket: a short arrival end and a long departure end. Lengths are our arithmetic from published braking and acceleration rates, not a design. Diagram by Idea Shelf Labs, made with AI tools, from data in B. T. Scales, Fundamentals of Train Operation.*
 
 ## How long the wire has to be
 
@@ -41,9 +41,9 @@ The pocket's length comes from one piece of physics. To reach a speed v at a ste
 
 Published rates give the a, in mph/s: the miles per hour a train gains each second. Urban and suburban passenger trains usually start at 1.0 to 2.5 mph/s. Express passenger trains run 0.5 to 1.25 mph/s. A freight train on level track manages 0.2 to 0.6 mph/s.
 
-![Range chart of typical initial acceleration. Urban and suburban passenger service runs 1–2.5 mph/s, express passenger 0.5–1.25 mph/s, and freight on level track 0.2–0.6 mph/s.](./images/acceleration-bands.png)
+![Range chart of typical initial acceleration. Urban and suburban passenger service runs 1–2.5 mph/s, express passenger 0.5–1.25 mph/s, and freight on level track 0.2–0.6 mph/s. (AI-assisted chart by Idea Shelf Labs)](./images/acceleration-bands.png)
 
-*Typical initial acceleration by type of train; rates fall as speed rises. Source: B. T. Scales.*
+*Typical initial acceleration by type of train; rates fall as speed rises. Chart by Idea Shelf Labs, made with AI tools, from B. T. Scales data.*
 
 Now size the pocket for the express train from the station section, handing off at 79 mph, at the slow end of the express band, 0.5 mph/s. Reaching 79 mph takes about 160 seconds, and the train covers about 1.7 miles on the way. That's a floor. Those are starting rates, and they fall as the train gains speed, so the real run-up is longer. If the rate averaged 0.3 mph/s over the whole run, the same run-up would stretch to nearly 3 miles. We have no speed curve for a real consist yet.
 
@@ -87,9 +87,9 @@ We found no measured price for a station pocket, so the only yardstick is publis
 
 The same railroad-association study, AAR's for short, prices the overhead contact system at $2.5 million per track mile where construction is simple, before contingency. With contingency it's $3.8 to $4.7 million per track mile. It also says other recent US projects cost $9 million per track mile for overhead line and utility work.
 
-![Bar chart of wire cost per track mile. The overhead contact system alone costs 2.5–4.7 million USD per track mile in the Association of American Railroads study, from before to after contingency. Other recent US projects cost 9 million USD per track mile for overhead line and utility work.](./images/wire-cost.png)
+![Bar chart of wire cost per track mile. The overhead contact system alone costs 2.5–4.7 million USD per track mile in the Association of American Railroads study, from before to after contingency. Other recent US projects cost 9 million USD per track mile for overhead line and utility work. (AI-assisted chart by Idea Shelf Labs)](./images/wire-cost.png)
 
-*Full-wire cost per track mile; we found no measured pocket cost. Source: Association of American Railroads.*
+*Full-wire cost per track mile; we found no measured pocket cost. Chart by Idea Shelf Labs, made with AI tools, from Association of American Railroads data.*
 
 Caltrain's figure is a different kind of number. Its project budget is $2.44 billion for a 51-mile corridor. It covers tunnels, signals, substations, catenary and 96 vehicles. Divided out, that's 47.8 million dollars per corridor mile by our estimate. Mind the units. The AAR numbers are per track mile; Caltrain's is per corridor mile with trains included, so it can't sit beside a pocket.
 
@@ -97,9 +97,9 @@ At network scale, the study itself sets the AAR total against 36 to 47 years of 
 
 Short wire has its own electrical bill. A forecast for Germany's Pfalznetz battery-train islands put instantaneous peaks at 2.6 to 6.7 MW while trains charged. The 15-minute rolling peaks were only 1.1 to 1.5 MW. Those are forecasts for a different kind of train. They flag the risk: if several trains dwell-charge at once, a busy pocket's feeder can be as hard to supply as a conventional electrification node.
 
-![Range chart of forecast power peaks at Pfalznetz wire islands. Instantaneous peaks while trains charge run 2.6–6.7 MW; rolling peaks over a quarter hour run 1.1–1.5 MW.](./images/island-power-peaks.png)
+![Range chart of forecast power peaks at Pfalznetz wire islands. Instantaneous peaks while trains charge run 2.6–6.7 MW; rolling peaks over a quarter hour run 1.1–1.5 MW. (AI-assisted chart by Idea Shelf Labs)](./images/island-power-peaks.png)
 
-*Forecast peaks while battery trains charge at short station wire. Source: German Aerospace Center (DLR) researchers, Civil-Comp Press.*
+*Forecast peaks while battery trains charge at short station wire. Chart by Idea Shelf Labs, made with AI tools, from data by German Aerospace Center (DLR) researchers, Civil-Comp Press.*
 
 ## The two rivals
 
